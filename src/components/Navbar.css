@@ -1,0 +1,81 @@
+body{margin:0;
+    font-family:Arial,Helvetica,sans-serif
+}
+
+.hero{
+  height:100vh;
+ background-image:url("../components/Image/background.png");
+  color:#fff;
+  
+}
+
+.navbar{
+    position:absolute;
+    top:25px;
+    left:40px
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px
+}
+
+.logo-icon{
+    border:2px solid #fff;
+    padding:6px 12px;
+    border-radius:6px;
+    font-weight:bold
+}
+.bold{
+    font-weight: bold;
+}
+
+.hero-content{
+  position:absolute;
+  top:30%;
+  left:50%;
+  left:0;
+  right:0; 
+  margin:auto;
+  text-align:center;
+  max-width:700px;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:10px; 
+}
+.hero-content h2{
+    font-size:38px;
+    color:#3622e9;
+    margin-top:0; 
+    
+}
+.hero-content p{
+    font-size:18px;
+    color:white
+}
+
+button{
+  margin-top:25px;
+  padding:14px 28px;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.btn-primary{
+    background:#014ff7;
+    border:none;
+    margin-right:15px
+}
+.buttons a{
+    text-decoration: none;
+    color: white;
+}
+.btn-secondary{
+    background:none;
+    border:1px solid #fff;
+  
+}
