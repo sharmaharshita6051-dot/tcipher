@@ -1,5 +1,5 @@
  
-import "./Navbar.css";
+import "./All.css";
 
 function Navbar() {
   return (
